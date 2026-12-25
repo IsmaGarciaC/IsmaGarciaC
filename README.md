@@ -2,7 +2,7 @@
 <p align="center">
 <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Computer+Science+Graduate;Software+Developer;Freelancer;Always%20learning%20new%20things&center=true&width=300&height=45"></a>
 </p>
-I am a software developer with a bachelor’s degree in Computer Science and a 100% English-language education (C1). I have a solid foundation in software engineering. I am known for my academic excellence, structured approach, proactivity, and discipline. I bring analytical thinking and the ability to learn quickly. I am looking to join a development team to contribute clean, well-structured code.
+I am a software developer with a Bachelor’s Degree in Computer Science and a 100% English-language education (C1). I have a solid foundation in software engineering. I am known for my academic excellence, structured approach, proactivity, and discipline. I bring analytical thinking and the ability to learn quickly. I am looking to join a development team to contribute clean, well-structured code.
 
 Open to opportunities in Cuenca, Ecuador and remote.  
 
