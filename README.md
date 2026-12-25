@@ -1,69 +1,72 @@
-<h1 align="center"><b>Hi, I'm Ismael García </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Hi, I'm Ismael García</h1>
+
 <p align="center">
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Computer+Science+Graduate;Software+Developer;Freelancer;Always%20learning%20new%20things&center=true&width=300&height=45"></a>
+  <strong>Computer Science Graduate | Junior Software Developer</strong><br/>
+  Cuenca, Ecuador · Open to local and remote opportunities
 </p>
-I am a software developer with a Bachelor’s Degree in Computer Science and a 100% English-language education (C1). I have a solid foundation in software engineering. I am known for my academic excellence, structured approach, proactivity, and discipline. I bring analytical thinking and the ability to learn quickly. I am looking to join a development team to contribute clean, well-structured code.
 
-Open to opportunities in Cuenca, Ecuador and remote.  
-
-Contact me at: <a href="mailto:melgarciacas@gmail.com">melgarciacas@gmail.com</a>  
-
-<h2>
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3l0cWxnMHdtc2lsYXV5bG9zMmQ5ZHgya3Jrdjc1Zng0a3NlbnRkbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/pGnNhScvs9Udt1WSkA/giphy.gif" width="25px">
-  Education
-</h2>
-
-**MIU City University Miami** (remote) <br/>
-🎓 B.S. in Computer Science<br/>
-📅 2022 – 2026 <br/>
-🎯 Term GPA: 3.82 / 4.00 <br/>
-✅ Completed. <br/>
-
-**U.E.P. Liceo Americano Católico**<br/>
-🎓 Technical High School Diploma in Computer Science <br/>
-📅 2016 – 2022 <br/>
-🏅 National Flag Bearer · Top graduate of the Class of 2022 <br/>
-✅ Completed. <br/>
-
-**CS50: Introduction to Computer Science (Harvard)**<br/>
-⏳ In progress. <br/>
-
-<h2><img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25px"> Featured Project</h2>
-
-**[VRAIP – Volcanic Risk Advisory & Alert Interpretation Platform](https://github.com/IsmaGarciaC/VRAIP_Project)** → Capstone project. <br/>
-<br/>
-A Python web platform that extracts the daily volcanic bulletins (PDF) published by Ecuador's Instituto Geofísico (IG-EPN), structures the data with Pandas and SQLite, classifies activity into four alert levels with a rule-based engine, and uses the Gemini API to turn technical language into clear recommendations for the public. Includes an interactive dashboard built with Streamlit and Plotly.  
-
-<h2><img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25px"> Skills</h2>
-
-<h4>Languages</h4>
-<span>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-</span>  
-
-<h4>Databases</h4>
-<span>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
-</span>  
-
-<h4>Libraries & Tools</h4>
-<span>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white">
-  <img src="https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=for-the-badge">
-  <img src="https://img.shields.io/badge/pdfplumber-555555?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-</span>  
-
-<h4>Social & Contact</h4>
-<p>
-<a href="https://github.com/IsmaGarciaC" target="_blank"><img alt="github" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/ismael-garciacc/" target="_blank"><img alt="linkedin" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:melgarciacas@gmail.com" target="_blank"><img alt="gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ismael-garciacc/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:melgarciacas@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
+
+## About Me
+
+I'm a Computer Science graduate interested in building practical, reliable software and developing strong software engineering fundamentals. I enjoy breaking down problems, understanding how systems work, and turning requirements into maintainable solutions.
+
+I graduated from **MIU City University Miami as the university's top graduate**. I completed my degree through an English-language academic program and have **C1-level English proficiency**.
+
+I'm currently looking for a junior software development opportunity where I can contribute, learn from experienced engineers, and grow as part of a development team.
+
+## Technical Skills
+
+**Programming & Web**
+- Python, Java, SQL
+- HTML, CSS, JavaScript
+
+**Data & Libraries**
+- SQLite, Pandas
+- Streamlit, Plotly
+
+**Tools**
+- Git, GitHub, Linux
+
+## Featured Projects
+
+### [Expenses CLI](https://github.com/IsmaGarciaC/expenses_cli_project)
+A command-line expense tracker built with Python. The project focuses on clean code organization, type hints, input validation, reliable JSON persistence, and automated testing.
+
+**Technologies:** Python, JSON, pytest, Git, GitHub Actions.
+
+### [VRAIP — Volcanic Risk Advisory & Alert Interpretation Platform](https://github.com/IsmaGarciaC/VRAIP_Project)
+My Computer Science capstone project. A Python web application that processes daily volcanic bulletins published by Ecuador's Instituto Geofísico (IG-EPN), structures information from PDF reports, classifies volcanic activity into four alert levels, and presents public-oriented recommendations through an interactive dashboard.
+
+**Technologies:** Python, Pandas, SQLite, Streamlit, Plotly, Gemini API.
+
+## Education
+
+**MIU City University Miami**  
+B.S. in Computer Science · 2022–2026  
+**University Top Graduate**
+
+**U.E.P. Liceo Americano Católico**  
+Technical High School Diploma in Computer Science · 2016–2022  
+National Flag Bearer · Top graduate of the Class of 2022
+
+## Currently Learning
+
+- Backend development and REST API design
+- Relational database design and SQL
+- Automated testing and software quality
+- Docker and development environments
+- Frontend development with React and TypeScript
+
+## Get in Touch
+
+- **Email:** [melgarciacas@gmail.com](mailto:melgarciacas@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ismael-garciacc](https://www.linkedin.com/in/ismael-garciacc/)
+- **GitHub:** [github.com/IsmaGarciaC](https://github.com/IsmaGarciaC)
